@@ -29,8 +29,4 @@ streamlit run main.py
 
 No API key is needed. The app only constructs and displays prompt text. It does not generate an AI answer itself; paste the generated prompt into ChatGPT to get a response.
 
-## GitHub repository
 
-Suggested name: `prompt-builder-no-api`
-
-Description: A no-API prompt engineering playground built with Python and Streamlit. Create structured prompts using role, character, context, task, constraints, and output format, then copy them into an AI chat for testing.
